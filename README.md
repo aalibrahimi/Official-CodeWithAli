@@ -1,8 +1,8 @@
-# CodeWithAli
+# Atlas Studio
 
- At CodeWithAli, we design, develop and host websites for individual clients aiming to strengthen their online presence. As well as for companies seeking a modern, feature-rich platform to boost business growth.
+ At Atlas Studio, we design, develop and host websites for individual clients aiming to strengthen their online presence. As well as for companies seeking a modern, feature-rich platform to boost business growth.
 
->*\*CodeWithAli is licensed under the terms of the GNU GPLv3 License*
+>*\*Atlas Studio is licensed under the terms of the GNU GPLv3 License*
 
 ---
 

@@ -15,9 +15,11 @@ import { NewsletterCTA } from "@/components/blog/NewsletterCTA";
 import { BlogIndex } from "./_components/BlogIndex";
 
 export const metadata: Metadata = {
-  title: "The Studio — CodeWithAli Blog",
+  title: "The Studio — Atlas Studio Blog",
   description:
-    "Studio notes, playbooks, and engineering writing from the CodeWithAli team. One honest post at a time, zero filler.",
+    "Studio notes, playbooks, and engineering writing from the Atlas Studio team. One honest post at a time, zero filler.",
+  // Posts are written in English, so every language version points here
+  alternates: { canonical: "/en/blog" },
 };
 
 export default function BlogPage() {

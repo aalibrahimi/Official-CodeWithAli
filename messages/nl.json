@@ -170,7 +170,7 @@
     "desc": " Meer dan alleen ontwikkelaars, we zijn partners in uw digitale reis, toegewijd aan het transformeren van uw ideeën in krachtige digitale ervaringen.",
     "mission": {
       "header": " Onze Missie",
-      "desc": "Bij CodeWithAli is onze missie om bedrijven en individuen te versterken door zorgvuldig ontworpen digitale oplossingen. Wij geloven dat technologie zowel krachtig als toegankelijk moet zijn, echte resultaten moet leveren en tegelijkertijd uitzonderlijke gebruikerservaringen moet bieden.",
+      "desc": "Bij Atlas Studio is onze missie om bedrijven en individuen te versterken door zorgvuldig ontworpen digitale oplossingen. Wij geloven dat technologie zowel krachtig als toegankelijk moet zijn, echte resultaten moet leveren en tegelijkertijd uitzonderlijke gebruikerservaringen moet bieden.",
       "sub": "  Wereldwijd Bereik, Persoonlijke Aanpak",
       "subDesc": " We werken met klanten wereldwijd maar behouden de persoonlijke aandacht van een boutique-bureau. Elk project krijgt onze volledige toewijding, ongeacht de omvang.",
       "sub2": " Resultaatgerichte Ontwikkeling",
@@ -277,7 +277,7 @@
       "badge": "ONS VERHAAL",
       "title": "Hoe We Zijn Begonnen",
       "header": "Van Passie naar Doel",
-      "sub": "CodeWithAli begon in 2019 toen onze oprichter Ali een gat in de markt identificeerde: bedrijven hadden technische excellentie nodig in combinatie met strategische begeleiding. Wat begon als freelance consultancy groeide snel toen klanten onze unieke aanpak herkenden.",
+      "sub": "Atlas Studio (voorheen CodeWithAli) begon in 2019 toen onze oprichter Ali een gat in de markt identificeerde: bedrijven hadden technische excellentie nodig in combinatie met strategische begeleiding. Wat begon als freelance consultancy groeide snel toen klanten onze unieke aanpak herkenden.",
       "subDesc": "Vandaag zijn we uitgegroeid tot een full-service digitaal bureau, waarbij we onze kernwaarden behouden terwijl we onze mogelijkheden uitbreiden om een diverse reeks klanten te bedienen.",
       "header2": "Onze Groei Filosofie",
       "sub2": "We geloven in duurzame groei—zowel voor onze klanten als voor onszelf. In plaats van snel te schalen ten koste van kwaliteit, hebben we zorgvuldig ons team opgebouwd met gespecialiseerde experts die onze toewijding aan excellentie delen.",
@@ -1704,7 +1704,7 @@
   "Portfolio": {
     "title": "Ons",
     "title2": "Portfolio",
-    "sub": "Hier worden websites gepresenteerd die wij voor onze klanten hebben ontworpen en ontwikkeld.",
+    "sub": "Sites en producten die wij voor klanten hebben ontworpen, gebouwd en gelanceerd, plus eigen producten.",
     "category": {
       "1": "Web Ontwikkeling",
       "2": "Desktop Ontwikkeling",
@@ -1714,7 +1714,38 @@
       "6": ""
     },
     "holder": "Project Afbeelding Placeholder",
-    "viewbtn": "Bekijk Project"
+    "viewbtn": "Bekijk Project",
+    "kinds": {
+      "web": "Website",
+      "saas": "SaaS-product",
+      "product": "Eigen product",
+      "app": "Web- en desktopapp",
+      "design": "Design",
+      "store": "Webshop"
+    },
+    "items": {
+      "revora": "Platform voor boekingsoperaties voor salesteams van hotels. Wij ontwierpen en bouwden de productinterface en de marketingsite.",
+      "takeover": "Onze eigen desktopapp om de boekhouding, werving, contracten en inbox van een bedrijf op één plek te beheren.",
+      "noir": "Site voor een besloten autodetailingstudio in San Jose, gebouwd rond het boeken van een adviesgesprek.",
+      "emma": "Portfolio voor een social media manager, met een eigen dashboard waar zij haar posts toevoegt en ordent.",
+      "knoz": "Meertalige bedrijfssite voor Knoz Al-Najah, een bouwbedrijf.",
+      "simplicity": "Budgetapp met een marketingsite en een webdashboard.",
+      "harsh": "Portfolio van productdesigner Harshdeep Nehra met zijn casestudy’s.",
+      "phantom": "Webshop voor een bouwer van pc’s op maat, met onderdelen en kant-en-klare systemen.",
+      "reggaeeli": "Muzieksite voor het reggaeproject Reggaeeli.",
+      "merged": "Leadgeneratiesite voor een bouwbedrijf.",
+      "iraqi": "Site voor een thuisbakkerij met zoetigheden uit het Midden-Oosten.",
+      "mario": "Dienstensite voor een lokaal transportbedrijf, gebouwd om telefoontjes op te leveren."
+    },
+    "visit": "Site bekijken",
+    "featured": "Nieuwste werk",
+    "more": "Meer werk",
+    "templatesTitle": "Starttemplates per branche",
+    "templatesDesc": "Acht demosites voor tandartsen, restaurants, advocatenkantoren en meer. Klik door een volledige flow voordat wij die van u bouwen.",
+    "templatesBtn": "Templates bekijken",
+    "ctaTitle": "Heeft u een project in gedachten?",
+    "ctaBtn": "Start uw project",
+    "earlier": "Eerder werk"
   },
   "Merch": {
     "badge": {
@@ -1955,12 +1986,75 @@
       "legal": {
         "title": "Privacy",
         "links": {
-          "1": "CodeWithAli. Alle rechten voorbehouden.",
+          "1": "Atlas Studio. Alle rechten voorbehouden.",
           "2": "Privacybeleid",
           "3": "Servicevoorwaarden",
           "4": "Cookiebeleid"
         }
       }
+    },
+    "formerly": "Voorheen CodeWithAli"
+  },
+  "Seo": {
+    "home": {
+      "title": "Atlas Studio | Studio voor webdesign en webontwikkeling in San Jose, CA",
+      "description": "Atlas Studio ontwerpt, bouwt en host websites, webapps en mobiele apps voor kleine bedrijven en startups. Gevestigd in San Jose, Californië, met klanten over de hele wereld."
+    },
+    "about": {
+      "title": "Over de studio",
+      "description": "Atlas Studio, voorheen CodeWithAli, is een kleine studio voor webontwikkeling in San Jose, Californië. Maak kennis met het team, onze werkwijze en onze waarden."
+    },
+    "services": {
+      "title": "Webdesign, webontwikkeling en hosting",
+      "description": "Websites, webapps, mobiele apps, UI/UX-design, webshops, SEO en hosting van één klein team. Bekijk wat elke dienst inhoudt."
+    },
+    "webDevelopment": {
+      "title": "Website op maat laten maken",
+      "description": "Snelle, op maat geprogrammeerde websites met Next.js en React. Ontworpen rond uw bedrijf, eenvoudig bij te werken en klaar voor zoekmachines."
+    },
+    "mobile": {
+      "title": "Mobiele apps voor iOS en Android",
+      "description": "Wij ontwerpen en bouwen mobiele apps voor iOS en Android, van het eerste prototype tot de release in de App Store en Google Play."
+    },
+    "uiux": {
+      "title": "UI/UX-design",
+      "description": "Interface- en ervaringsontwerp voor websites en apps: onderzoek, wireframes, prototypes en een designsysteem waarmee ontwikkelaars kunnen bouwen."
+    },
+    "ecommerce": {
+      "title": "Webshop laten maken",
+      "description": "Webshops met veilige checkout, voorraadbeheer en kaartbetalingen. Gebouwd om snel te laden en bezoekers om te zetten in bestellingen."
+    },
+    "seo": {
+      "title": "SEO-optimalisatie",
+      "description": "Technische SEO, laadsnelheid, gestructureerde data en contentverbeteringen waarmee de juiste klanten uw site vinden op Google."
+    },
+    "hosting": {
+      "title": "Webhosting en onderhoud",
+      "description": "Beheerde hosting met monitoring, back-ups, beveiligingsupdates en kleine inhoudelijke aanpassingen, zodat uw site snel en online blijft."
+    },
+    "portfolio": {
+      "title": "Portfolio: websites en apps die wij bouwden",
+      "description": "Recent werk van Atlas Studio: hotelsoftware, een autodetailingstudio, portfolio’s voor makers, webshops en meer. Bekijk de live sites."
+    },
+    "contact": {
+      "title": "Neem contact op voor een gratis adviesgesprek",
+      "description": "Vertel ons over uw project en ontvang binnen 24 uur een reactie. Gratis adviesgesprek en een duidelijke offerte."
+    },
+    "costSimulator": {
+      "title": "Kosten van een website berekenen",
+      "description": "Schat in wat uw website of app gaat kosten. Kies de functies die u nodig hebt en bekijk een prijsindicatie."
+    },
+    "merchandise": {
+      "title": "Merchandise",
+      "description": "Shirts, hoodies en accessoires van Atlas Studio."
+    },
+    "terms": {
+      "title": "Algemene voorwaarden",
+      "description": "De voorwaarden die gelden voor webontwikkeling en digitale diensten van Atlas Studio."
+    },
+    "contract": {
+      "title": "Contract",
+      "description": "Projectcontract voor klanten van Atlas Studio."
     }
   }
 }

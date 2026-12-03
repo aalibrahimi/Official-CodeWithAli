@@ -129,7 +129,7 @@ export const EmailContact: React.FC<Readonly<EmailContactProps>> = ({
       <div style={styles.card}>
         {/* Header */}
         <div style={styles.header}>
-          <p style={styles.eyebrow}>New lead · CodeWithAli</p>
+          <p style={styles.eyebrow}>New lead · Atlas Studio</p>
           <h1 style={styles.title}>
             {name}
             {company ? <span style={{ color: "rgba(15,15,16,0.6)", fontWeight: 400 }}> · {company}</span> : null}

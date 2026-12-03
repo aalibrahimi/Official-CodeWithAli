@@ -32,12 +32,12 @@ export default function Footer() {
             <Link href="/" className="inline-flex items-center gap-3">
               <Image
                 src="/codewithali.png"
-                alt="CodeWithAli"
+                alt="Atlas Studio"
                 width={80}
                 height={80}
                 className="h-10 w-10 rounded-full border border-[#C8102E]/40"
               />
-              <span className="text-[20px] font-semibold tracking-tight">CodeWithAli</span>
+              <span className="text-[20px] font-semibold tracking-tight">Atlas Studio</span>
             </Link>
             <p className="mt-8 max-w-md text-[15.5px] leading-relaxed text-[#0F0F10]/70 dark:text-white/70">
               {t("compDesc")}
@@ -115,9 +115,11 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-[#C8102E]" />
             © {new Date().getFullYear()} {t("nav.legal.links.1")}
+            {/* Keeps the old name findable while people still search for it */}
+            <span className="normal-case tracking-normal opacity-80">· {t("formerly")}</span>
           </div>
           <p>
-            {t("cwaMark")} <span className="text-[#D4AF37]">CodeWithAli</span>
+            {t("cwaMark")} <span className="text-[#D4AF37]">Atlas Studio</span>
           </p>
         </div>
       </div>

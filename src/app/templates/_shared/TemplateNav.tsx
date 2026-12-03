@@ -55,7 +55,7 @@ export function TemplateNav({
           <ArrowLeft className="h-3 w-3" />
           Template gallery
         </Link>
-        <span className="hidden sm:inline">A CodeWithAli demo</span>
+        <span className="hidden sm:inline">An Atlas Studio demo</span>
       </div>
 
       <header
@@ -205,7 +205,7 @@ export function TemplateFooter({
           <div className="flex flex-col gap-2">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] opacity-60">Built by</p>
             <a href="/" className="text-[13.5px] transition-opacity hover:opacity-60">
-              CodeWithAli →
+              Atlas Studio →
             </a>
           </div>
         </div>

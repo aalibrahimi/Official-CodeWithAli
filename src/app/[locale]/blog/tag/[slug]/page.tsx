@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
@@ -23,8 +24,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const tag = getTag(slug);
   return {
-    title: `#${tag.name} — CodeWithAli Blog`,
-    description: `Posts tagged ${tag.name} from the CodeWithAli studio.`,
+    title: `#${tag.name} — Atlas Studio Blog`,
+    description: `Posts tagged ${tag.name} from Atlas Studio.`,
   };
 }
 
@@ -33,7 +34,9 @@ export default async function BlogTagPage({
 }: {
   params: Promise<RouteParams>;
 }) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
+  // Lets next-intl render this page statically; without it the page returns a 500
+  setRequestLocale(locale);
   const tag = getTag(slug);
   const posts = getPostsByTag(slug);
 

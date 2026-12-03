@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -22,9 +23,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { issue } = await params;
   const data = getIssueBySlug(issue);
-  if (!data) return { title: "Not found — CodeWithAli" };
+  if (!data) return { title: "Not found — Atlas Studio" };
   return {
-    title: `${data.title} — CodeWithAli Newsletter`,
+    title: `${data.title} — Atlas Studio Newsletter`,
     description: data.summary,
     openGraph: {
       title: data.title,
@@ -41,7 +42,9 @@ export default async function NewsletterIssuePage({
 }: {
   params: Promise<RouteParams>;
 }) {
-  const { issue } = await params;
+  const { locale, issue } = await params;
+  // Lets next-intl render this page statically; without it the page returns a 500
+  setRequestLocale(locale);
   const data = getIssueBySlug(issue);
   if (!data) notFound();
 

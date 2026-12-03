@@ -5,7 +5,7 @@
  *
  * Every template hosts a mocked checkout flow and a distinct
  * design language so prospects clicking through can evaluate
- * CodeWithAli's range.
+ * Atlas Studio's range.
  */
 
 export interface TemplateMeta {

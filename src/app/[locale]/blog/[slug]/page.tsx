@@ -6,6 +6,7 @@
  * returns metadata for SEO / OG tags. All rendering is static — no
  * data fetching at runtime.
  */
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -39,13 +40,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-  if (!post) return { title: "Not found — CodeWithAli" };
-  const title = post.seo?.title ?? `${post.title} — CodeWithAli`;
+  if (!post) return { title: "Not found — Atlas Studio" };
+  const title = post.seo?.title ?? `${post.title} — Atlas Studio`;
   const description = post.seo?.description ?? post.excerpt;
   const ogImage = post.seo?.ogImage ?? post.cover.src;
   return {
     title,
     description,
+    // Posts are written in English, so every language version points to the English URL
+    alternates: { canonical: `/en/blog/${slug}` },
     openGraph: {
       title,
       description,
@@ -69,6 +72,8 @@ export default async function BlogPostPage({
   params: Promise<RouteParams>;
 }) {
   const { locale, slug } = await params;
+  // Lets next-intl render this page statically; without it the page returns a 500
+  setRequestLocale(locale);
   const post = getPostBySlug(slug);
   if (!post) notFound();
 

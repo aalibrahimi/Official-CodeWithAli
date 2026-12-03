@@ -10,9 +10,10 @@ import { getAllIssues, getLatestIssue } from "@/content/newsletter";
 import { NewsletterForm } from "@/components/blog/NewsletterForm";
 
 export const metadata: Metadata = {
-  title: "Studio Dispatch — CodeWithAli Newsletter",
+  title: "Studio Dispatch — Atlas Studio Newsletter",
   description:
-    "One email a month. What we shipped, what we read, and what we argued about — from the CodeWithAli studio.",
+    "One email a month. What we shipped, what we read, and what we argued about — from Atlas Studio.",
+  alternates: { canonical: "/en/newsletter" },
 };
 
 export default function NewsletterPage() {
@@ -35,7 +36,7 @@ export default function NewsletterPage() {
             </h1>
             <p className="mt-6 max-w-xl text-[18px] leading-[1.7] text-white/65">
               What we shipped, what we read, and what we argued about from the
-              CodeWithAli studio. Honest dispatches. Zero tracking pixels.
+              Atlas Studio. Honest dispatches. Zero tracking pixels.
               One-click unsubscribe.
             </p>
             <div id="subscribe" className="mt-9 max-w-xl">

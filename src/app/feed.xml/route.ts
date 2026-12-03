@@ -8,9 +8,9 @@ import { getAllPosts } from "@/content/blog";
 import { getCategory } from "@/content/blog/taxonomy";
 
 const SITE = "https://codewithali.com";
-const FEED_TITLE = "CodeWithAli — The Studio";
+const FEED_TITLE = "Atlas Studio — The Studio";
 const FEED_DESCRIPTION =
-  "Studio notes, playbooks, and engineering writing from the CodeWithAli team.";
+  "Studio notes, playbooks, and engineering writing from the Atlas Studio team.";
 
 function escape(s: string): string {
   return s

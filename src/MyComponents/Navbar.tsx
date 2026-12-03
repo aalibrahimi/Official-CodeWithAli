@@ -110,7 +110,7 @@ export function Navbar(): React.ReactElement {
         <Link href="/" draggable={false} className="group flex items-center gap-3">
           <Image
             src="/codewithali.png"
-            alt="CodeWithAli"
+            alt="Atlas Studio"
             draggable={false}
             className="h-9 w-9 rounded-full border border-[#C8102E]/40 shadow-[0_0_0_1px_rgba(200,16,46,0.1)] transition-transform group-hover:scale-105"
             width={80}
@@ -121,7 +121,7 @@ export function Navbar(): React.ReactElement {
             "text-[15px] font-semibold tracking-tight text-[#0F0F10] dark:text-white lg:text-[16px]",
             isRTL ? "mr-0" : "ml-0",
           )}>
-            CodeWithAli
+            Atlas Studio
           </span>
         </Link>
 

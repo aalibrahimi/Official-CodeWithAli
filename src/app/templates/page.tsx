@@ -18,7 +18,7 @@ export default function TemplateGalleryPage() {
       <div className="flex items-center justify-between border-b border-black/5 px-6 py-3 text-[11px] font-medium uppercase tracking-[0.2em] text-black/55">
         <Link href="/" className="inline-flex items-center gap-1.5 transition-colors hover:text-black">
           <ArrowLeft className="h-3 w-3" />
-          CodeWithAli
+          Atlas Studio
         </Link>
         <span>Templates</span>
       </div>
@@ -31,7 +31,7 @@ export default function TemplateGalleryPage() {
           transition={{ duration: 0.5 }}
           className="mb-5 text-[11.5px] font-semibold uppercase tracking-[0.28em] text-black/55"
         >
-          Built by CodeWithAli · 2026
+          Built by Atlas Studio · 2026
         </motion.p>
         <motion.h1
           initial={{ opacity: 0, y: 12 }}

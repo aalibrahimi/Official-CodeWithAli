@@ -4,7 +4,7 @@ export const AUTHORS: Record<string, Author> = {
   ali: {
     id: "ali",
     name: "Ali Alibrahimi",
-    role: "Founder, CodeWithAli",
+    role: "Founder, Atlas Studio",
     bio: "Builds agencies the way good software is built — iteratively, and with a bias for action. Writes about what we ship and why.",
     avatar: "/codewithali.png",
     socials: {
@@ -16,7 +16,7 @@ export const AUTHORS: Record<string, Author> = {
   },
   team: {
     id: "team",
-    name: "The CodeWithAli Team",
+    name: "The Atlas Studio Team",
     role: "Studio",
     bio: "Short dispatches written jointly by our design + engineering team about how we work and what we care about.",
     avatar: "/codewithali.png",

@@ -603,7 +603,7 @@ export default function ContractForm() {
                   <ul className="text-black dark:text-gray-300 space-y-1 text-sm">
                     <li>• Client owns final deliverables</li>
                     <li>• Ownership transfers upon full payment</li>
-                    <li>• CodeWithAli retains methodologies</li>
+                    <li>• Atlas Studio retains methodologies</li>
                     <li>• Portfolio display rights reserved</li>
                   </ul>
                 </div>
@@ -636,7 +636,7 @@ export default function ContractForm() {
                         {
                           name: "agreedToTerms",
                           label: "Terms and Conditions",
-                          desc: "I have read, understood, and agree to be bound by the Terms and Conditions of CodeWithAli.",
+                          desc: "I have read, understood, and agree to be bound by the Terms and Conditions of Atlas Studio.",
                         },
                         {
                           name: "agreedToRevisionPolicy",

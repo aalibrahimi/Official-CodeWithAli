@@ -183,7 +183,7 @@ export async function POST(req: NextRequest) {
   // Looks legit — send it.
   try {
     const { data, error } = await resend.emails.send({
-      from: "CodeWithAli Website <unfold@codewithali.com>",
+      from: "Atlas Studio Website <unfold@codewithali.com>",
       to: ["blazehunterhp@gmail.com", "aalibrahimi0@gmail.com"],
       replyTo: email, // Reply goes straight to the prospect, not us.
       subject: `New lead · ${name}${company ? ` (${company})` : ""} · ${budget}`,

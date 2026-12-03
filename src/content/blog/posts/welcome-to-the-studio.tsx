@@ -13,14 +13,14 @@ const post: BlogPost = {
   tags: ["process", "launch"],
   cover: {
     src: "/codewithali.png",
-    alt: "CodeWithAli logo mark",
+    alt: "Atlas Studio logo mark",
   },
   featured: false,
   content: [
     {
       type: "lead",
       children:
-        "Hello. This is the new CodeWithAli blog. Before we dive into anything else, a quick promise — and a few things we will not be doing.",
+        "Hello. This is the new Atlas Studio blog. Before we dive into anything else, a quick promise — and a few things we will not be doing.",
     },
     {
       type: "h2",

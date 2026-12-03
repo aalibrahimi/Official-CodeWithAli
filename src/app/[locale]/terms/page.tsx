@@ -134,7 +134,7 @@ export default function TermsAndConditions() {
             Terms and Conditions
           </h1>
           <p className="text-black dark:text-gray-400 text-lg">
-            These terms govern your use of CodeWithAli&apos;s website development and digital services.
+            These terms govern your use of Atlas Studio&apos;s website development and digital services.
           </p>
           <p className="text-sm text-gray-500 mt-4">
             Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
@@ -152,10 +152,10 @@ export default function TermsAndConditions() {
             </CardHeader>
             <CardContent className="space-y-4 text-black/70 dark:text-gray-300">
               <p>
-                Welcome to CodeWithAli. These Terms and Conditions (&quot;Terms&quot;) govern your use of our website development, application development, and digital services. By contacting us or engaging our services, you agree to be bound by these Terms.
+                Welcome to Atlas Studio (formerly CodeWithAli). These Terms and Conditions (&quot;Terms&quot;) govern your use of our website development, application development, and digital services. By contacting us or engaging our services, you agree to be bound by these Terms.
               </p>
               <p>
-                CodeWithAli is a professional web development company specializing in custom websites, web applications, mobile apps, UI/UX design, e-commerce solutions, SEO optimization, and hosting services for businesses and individuals.
+                Atlas Studio is a professional web development company specializing in custom websites, web applications, mobile apps, UI/UX design, e-commerce solutions, SEO optimization, and hosting services for businesses and individuals.
               </p>
               <div className="p-4 bg-red-500/10 border border-red-500/20 rounded-lg">
                 <p className="text-sm dark:text-red-400 text-red-800">
@@ -177,7 +177,7 @@ export default function TermsAndConditions() {
             </CardHeader>
             <CardContent className="space-y-4 text-black/70 dark:text-gray-300">
               <p>
-                By contacting CodeWithAli, visiting our website, or engaging our services, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions.
+                By contacting Atlas Studio, visiting our website, or engaging our services, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions.
               </p>
               
               <div className="space-y-3">
@@ -228,7 +228,7 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Contract Execution Process</h4>
                 <ol className="space-y-2 list-decimal list-inside text-sm">
-                  <li><strong>Initial Contact:</strong> Client contacts CodeWithAli expressing interest in services</li>
+                  <li><strong>Initial Contact:</strong> Client contacts Atlas Studio expressing interest in services</li>
                   <li><strong>Consultation:</strong> We discuss project requirements and provide initial quote</li>
                   <li><strong>Proposal Acceptance:</strong> Client accepts written proposal and these Terms</li>
                   <li><strong>Contract Signing:</strong> Formal service agreement is executed</li>
@@ -242,7 +242,7 @@ export default function TermsAndConditions() {
                   Upon contract execution and deposit payment, you agree that:
                 </p>
                 <ul className="space-y-1 list-disc list-inside text-sm">
-                  <li>CodeWithAli is NOT liable for any business consequences, losses, or damages resulting from our services</li>
+                  <li>Atlas Studio is NOT liable for any business consequences, losses, or damages resulting from our services</li>
                   <li>All disputes must be resolved through binding arbitration as outlined in these Terms</li>
                   <li>You waive your right to pursue legal action through courts except as specifically allowed herein</li>
                   <li>You assume full responsibility for all outcomes and consequences of the delivered services</li>
@@ -439,7 +439,7 @@ export default function TermsAndConditions() {
                   </ul>
                 </div>
                 <div className="p-4 bg-red-500/10 border border-red-500/20 rounded-lg">
-                  <h5 className="font-medium dark:text-white text-black mb-2">CodeWithAli Retention</h5>
+                  <h5 className="font-medium dark:text-white text-black mb-2">Atlas Studio Retention</h5>
                   <ul className="space-y-1 text-sm">
                     <li>• General methodologies and techniques</li>
                     <li>• Pre-existing code libraries and frameworks</li>
@@ -455,14 +455,14 @@ export default function TermsAndConditions() {
                   Projects may incorporate third-party libraries, frameworks, plugins, or tools. These components remain subject to their respective licenses and terms of use. Client is responsible for compliance with third-party license requirements and any associated costs or legal obligations.
                 </p>
                 <p className="text-sm text-black/70 dark:text-gray-400">
-                  <strong>Open Source Disclosure:</strong> Upon request, CodeWithAli will provide identification of open-source software components used in the project and links to their respective licenses.
+                  <strong>Open Source Disclosure:</strong> Upon request, Atlas Studio will provide identification of open-source software components used in the project and links to their respective licenses.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Client-Provided Materials</h4>
                 <p className="text-sm">
-                  Client warrants that all materials, content, images, and information provided for the project are either original work or properly licensed. Client indemnifies CodeWithAli against any claims of copyright or trademark infringement related to client-provided materials and agrees to defend and hold harmless CodeWithAli from any resulting legal actions or costs.
+                  Client warrants that all materials, content, images, and information provided for the project are either original work or properly licensed. Client indemnifies Atlas Studio against any claims of copyright or trademark infringement related to client-provided materials and agrees to defend and hold harmless Atlas Studio from any resulting legal actions or costs.
                 </p>
               </div>
             </CardContent>
@@ -572,10 +572,10 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Delivery Terms</h4>
                 <p className="text-sm mb-3">
-                  <strong>Project Completion Definition:</strong> &quot;Project completion&quot; occurs when CodeWithAli delivers all agreed-upon features and functionality as specified in the project scope, or if client fails to provide feedback or approval within 10 business days after delivery notification, whichever comes first.
+                  <strong>Project Completion Definition:</strong> &quot;Project completion&quot; occurs when Atlas Studio delivers all agreed-upon features and functionality as specified in the project scope, or if client fails to provide feedback or approval within 10 business days after delivery notification, whichever comes first.
                 </p>
                 <p className="text-sm">
-                  Project timelines are estimates based on normal circumstances and assume timely client feedback and material provision. Rush delivery may be available for an additional fee. CodeWithAli is not liable for any business losses due to delivery delays.
+                  Project timelines are estimates based on normal circumstances and assume timely client feedback and material provision. Rush delivery may be available for an additional fee. Atlas Studio is not liable for any business losses due to delivery delays.
                 </p>
               </div>
             </CardContent>
@@ -594,14 +594,14 @@ export default function TermsAndConditions() {
             <CardContent className="space-y-4 text-black/70 dark:text-gray-300">
               <div className="p-4 bg-red-500/10 border border-red-500/20 rounded-lg">
                 <p className="text-sm dark:text-red-400 text-red-800">
-                  <strong>LIABILITY WAIVER:</strong> By signing our contract and engaging our services, you waive claims against CodeWithAli for consequences, damages, or losses resulting from our services, except for claims arising from our gross negligence, willful misconduct, or material breach of this Agreement.
+                  <strong>LIABILITY WAIVER:</strong> By signing our contract and engaging our services, you waive claims against Atlas Studio for consequences, damages, or losses resulting from our services, except for claims arising from our gross negligence, willful misconduct, or material breach of this Agreement.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Release of Claims</h4>
                 <p className="text-sm mb-3">
-                  Client releases, waives, discharges, and holds harmless CodeWithAli from liability, claims, demands, actions, and causes of action arising out of or related to any loss, damage, or injury that may be sustained by Client or any third party in connection with our services, except for claims arising from CodeWithAli&apos;s gross negligence, willful misconduct, or material breach of this Agreement.
+                  Client releases, waives, discharges, and holds harmless Atlas Studio from liability, claims, demands, actions, and causes of action arising out of or related to any loss, damage, or injury that may be sustained by Client or any third party in connection with our services, except for claims arising from Atlas Studio&apos;s gross negligence, willful misconduct, or material breach of this Agreement.
                 </p>
                 
                 <h4 className="font-semibold dark:text-white text-black mb-2">Specific Waived Claims Include:</h4>
@@ -622,7 +622,7 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Scope of Waiver</h4>
                 <p className="text-sm">
-                  This waiver applies to all claims, whether arising from contract, tort, negligence, strict liability, or any other legal theory. It covers all damages, whether direct, indirect, incidental, consequential, or punitive. The waiver extends to CodeWithAli&apos;s employees, contractors, and affiliates.
+                  This waiver applies to all claims, whether arising from contract, tort, negligence, strict liability, or any other legal theory. It covers all damages, whether direct, indirect, incidental, consequential, or punitive. The waiver extends to Atlas Studio&apos;s employees, contractors, and affiliates.
                 </p>
               </div>
             </CardContent>
@@ -677,7 +677,7 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Risk Mitigation Responsibility</h4>
                 <p className="text-sm">
-                  Client acknowledges that they are solely responsible for implementing appropriate risk mitigation strategies for their business. CodeWithAli provides development services only and makes no warranties about business outcomes or success. Client assumes full responsibility for backup strategies, security measures, and business continuity planning.
+                  Client acknowledges that they are solely responsible for implementing appropriate risk mitigation strategies for their business. Atlas Studio provides development services only and makes no warranties about business outcomes or success. Client assumes full responsibility for backup strategies, security measures, and business continuity planning.
                 </p>
               </div>
             </CardContent>
@@ -696,14 +696,14 @@ export default function TermsAndConditions() {
             <CardContent className="space-y-4 text-black/70 dark:text-gray-300">
               <div className="p-4 bg-blue-500/10 border border-blue-500/20 rounded-lg">
                 <p className="text-sm dark:text-blue-400 text-blue-800">
-                  <strong>Client Protection Obligation:</strong> Client agrees to defend, indemnify, and hold harmless CodeWithAli from any claims, lawsuits, or legal actions arising from the client&apos;s use of our services or the delivered work product.
+                  <strong>Client Protection Obligation:</strong> Client agrees to defend, indemnify, and hold harmless Atlas Studio from any claims, lawsuits, or legal actions arising from the client&apos;s use of our services or the delivered work product.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Indemnification Scope</h4>
                 <p className="text-sm mb-3">
-                  Client agrees to indemnify CodeWithAli against all claims, damages, costs, and expenses (including reasonable attorney fees) arising from or related to:
+                  Client agrees to indemnify Atlas Studio against all claims, damages, costs, and expenses (including reasonable attorney fees) arising from or related to:
                 </p>
                 <ul className="space-y-1 list-disc list-inside text-sm">
                   <li>Client&apos;s use of the delivered website, application, or digital services</li>
@@ -716,14 +716,14 @@ export default function TermsAndConditions() {
                   <li>Any modifications made by client or third parties to delivered work</li>
                 </ul>
                 <p className="text-sm mt-3 text-gray-600 dark:text-gray-400">
-                  <em>This indemnification does not apply to claims arising from CodeWithAli&apos;s gross negligence, willful misconduct, or material breach of this Agreement.</em>
+                  <em>This indemnification does not apply to claims arising from Atlas Studio&apos;s gross negligence, willful misconduct, or material breach of this Agreement.</em>
                 </p>
               </div>
 
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Defense Obligation</h4>
                 <p className="text-sm">
-                  Client agrees to provide immediate notice of any claims and to assume the defense of any lawsuits or legal proceedings. If client fails to defend, CodeWithAli may do so at client&apos;s expense. Client will reimburse all costs, including attorney fees, regardless of the outcome of any legal proceedings.
+                  Client agrees to provide immediate notice of any claims and to assume the defense of any lawsuits or legal proceedings. If client fails to defend, Atlas Studio may do so at client&apos;s expense. Client will reimburse all costs, including attorney fees, regardless of the outcome of any legal proceedings.
                 </p>
               </div>
             </CardContent>
@@ -742,7 +742,7 @@ export default function TermsAndConditions() {
             <CardContent className="space-y-4 text-black/70 dark:text-gray-300">
               <div className="p-4 bg-purple-500/10 border border-purple-500/20 rounded-lg">
                 <p className="text-sm dark:text-purple-400 text-purple-800">
-                  <strong>BINDING ARBITRATION:</strong> You waive your right to sue CodeWithAli in court. All disputes must be resolved through binding arbitration. You cannot participate in class action lawsuits against CodeWithAli.
+                  <strong>BINDING ARBITRATION:</strong> You waive your right to sue Atlas Studio in court. All disputes must be resolved through binding arbitration. You cannot participate in class action lawsuits against Atlas Studio.
                 </p>
               </div>
 
@@ -782,16 +782,16 @@ export default function TermsAndConditions() {
                 <div>
                   <h5 className="font-medium dark:text-white text-black mb-2">Anti-Abuse Protection</h5>
                   <ul className="space-y-1 list-disc list-inside text-sm">
-                    <li><strong>Frivolous Claim Penalties:</strong> If a claim is deemed frivolous or brought in bad faith, the initiating party pays all costs including CodeWithAli&apos;s attorney fees</li>
+                    <li><strong>Frivolous Claim Penalties:</strong> If a claim is deemed frivolous or brought in bad faith, the initiating party pays all costs including Atlas Studio&apos;s attorney fees</li>
                     <li><strong>Good Faith Requirement:</strong> All parties must engage in good faith dispute resolution and provide honest, complete information</li>
                     <li><strong>Escalating Consequences:</strong> Repeat frivolous filers may be barred from future arbitration and required to use courts</li>
                   </ul>
                 </div>
 
                 <div className="mt-3">
-                  <h5 className="font-medium dark:text-white text-black mb-2">CodeWithAli Protection</h5>
+                  <h5 className="font-medium dark:text-white text-black mb-2">Atlas Studio Protection</h5>
                   <p className="text-sm text-black/70 dark:text-gray-400">
-                    If CodeWithAli is forced to initiate arbitration due to client non-payment or breach of contract, client agrees to reimburse all arbitration costs and attorney fees regardless of outcome, as these disputes arise from client&apos;s failure to meet contractual obligations.
+                    If Atlas Studio is forced to initiate arbitration due to client non-payment or breach of contract, client agrees to reimburse all arbitration costs and attorney fees regardless of outcome, as these disputes arise from client&apos;s failure to meet contractual obligations.
                   </p>
                 </div>
               </div>
@@ -799,7 +799,7 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Class Action Waiver</h4>
                 <p className="text-sm">
-                  Client waives the right to participate in any class action, collective action, or representative proceeding against CodeWithAli. All disputes must be brought individually. This arbitration clause survives termination of our relationship.
+                  Client waives the right to participate in any class action, collective action, or representative proceeding against Atlas Studio. All disputes must be brought individually. This arbitration clause survives termination of our relationship.
                 </p>
               </div>
             </CardContent>
@@ -825,7 +825,7 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Liability Limitation</h4>
                 <p className="text-sm mb-3">
-                  CodeWithAli&apos;s liability for any claim related to our services is limited to the total amount paid for the specific project or service in question. Under no circumstances shall our liability exceed this amount, except for claims arising from our gross negligence, willful misconduct, or material breach of this Agreement.
+                  Atlas Studio&apos;s liability for any claim related to our services is limited to the total amount paid for the specific project or service in question. Under no circumstances shall our liability exceed this amount, except for claims arising from our gross negligence, willful misconduct, or material breach of this Agreement.
                 </p>
               </div>
 
@@ -940,7 +940,7 @@ export default function TermsAndConditions() {
               <div>
                 <h4 className="font-semibold dark:text-white text-black mb-2">Entire Agreement</h4>
                 <p className="text-sm">
-                  These Terms constitute the complete and exclusive agreement between the parties and supersede all prior agreements, understandings, and representations. No modification is valid unless in writing and signed by CodeWithAli. Client&apos;s purchase orders or terms are hereby rejected and will not apply.
+                  These Terms constitute the complete and exclusive agreement between the parties and supersede all prior agreements, understandings, and representations. No modification is valid unless in writing and signed by Atlas Studio. Client&apos;s purchase orders or terms are hereby rejected and will not apply.
                 </p>
               </div>
             </CardContent>
@@ -1010,7 +1010,7 @@ export default function TermsAndConditions() {
 
               <div className="text-center">
                 <p className="text-sm text-black dark:text-gray-400 mb-4">
-                  These Terms and Conditions constitute the entire agreement between you and CodeWithAli regarding the use of our services.
+                  These Terms and Conditions constitute the entire agreement between you and Atlas Studio regarding the use of our services.
                 </p>
                 <Button 
                   variant="outline" 
@@ -1031,7 +1031,7 @@ export default function TermsAndConditions() {
             <CardContent className="p-8 text-center">
               <h3 className="text-2xl font-bold dark:text-white text-white mb-4">Agreement Acknowledgment</h3>
               <p className="text-white dark:text-gray-300 mb-6">
-                By contacting CodeWithAli, submitting a project inquiry, or engaging our services, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions in their entirety.
+                By contacting Atlas Studio, submitting a project inquiry, or engaging our services, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions in their entirety.
               </p>
               <div className="flex items-center justify-center gap-2 text-sm dark:text-red-400 text-white">
                 <CheckCircle className="w-4 h-4" />

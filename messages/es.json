@@ -170,7 +170,7 @@
     "desc": " Más que simples desarrolladores, somos socios en tu viaje digital, comprometidos a transformar tus ideas en experiencias digitales poderosas.",
     "mission": {
       "header": " Nuestra Misión",
-      "desc": "En CodeWithAli, nuestra misión es potenciar a empresas e individuos a través de soluciones digitales cuidadosamente elaboradas. Creemos que la tecnología debe ser tanto potente como accesible, impulsando resultados reales mientras proporciona experiencias de usuario excepcionales.",
+      "desc": "En Atlas Studio, nuestra misión es potenciar a empresas e individuos a través de soluciones digitales cuidadosamente elaboradas. Creemos que la tecnología debe ser tanto potente como accesible, impulsando resultados reales mientras proporciona experiencias de usuario excepcionales.",
       "sub": "  Alcance Global, Trato Personal",
       "subDesc": " Trabajamos con clientes de todo el mundo pero mantenemos la atención personalizada de una agencia boutique. Cada proyecto recibe nuestra dedicación completa independientemente de su tamaño.",
       "sub2": " Desarrollo Orientado a Resultados",
@@ -277,7 +277,7 @@
       "badge": "NUESTRA HISTORIA",
       "title": "Cómo Empezamos",
       "header": "De la Pasión al Propósito",
-      "sub": "CodeWithAli comenzó en 2019 cuando nuestro fundador Ali identificó una brecha en el mercado: las empresas necesitaban excelencia técnica combinada con orientación estratégica. Lo que comenzó como consultoría freelance creció rápidamente a medida que los clientes reconocieron nuestro enfoque único.",
+      "sub": "Atlas Studio (antes CodeWithAli) comenzó en 2019 cuando nuestro fundador Ali identificó una brecha en el mercado: las empresas necesitaban excelencia técnica combinada con orientación estratégica. Lo que comenzó como consultoría freelance creció rápidamente a medida que los clientes reconocieron nuestro enfoque único.",
       "subDesc": "Hoy, hemos evolucionado a una agencia digital de servicio completo, manteniendo nuestros valores fundamentales mientras expandimos nuestras capacidades para servir a una amplia gama de clientes.",
       "header2": "Nuestra Filosofía de Crecimiento",
       "sub2": "Creemos en el crecimiento sostenible, tanto para nuestros clientes como para nosotros mismos. En lugar de escalar rápidamente a expensas de la calidad, hemos construido cuidadosamente nuestro equipo con expertos especializados que comparten nuestra dedicación a la excelencia.",
@@ -1704,7 +1704,7 @@
   "Portfolio": {
     "title": "Nuestro",
     "title2": "Portafolio",
-    "sub": "Aquí se presentan los sitios web que hemos diseñado y desarrollado para nuestros clientes.",
+    "sub": "Sitios y productos que diseñamos, desarrollamos y lanzamos para clientes, además de productos propios.",
     "category": {
       "1": "Desarrollo Web",
       "2": "Desarrollo de Escritorio",
@@ -1714,7 +1714,38 @@
       "6": ""
     },
     "holder": "Marcador de Imagen del Proyecto",
-    "viewbtn": "Ver Proyecto"
+    "viewbtn": "Ver Proyecto",
+    "kinds": {
+      "web": "Sitio web",
+      "saas": "Producto SaaS",
+      "product": "Producto propio",
+      "app": "Aplicación web y de escritorio",
+      "design": "Diseño",
+      "store": "Tienda en línea"
+    },
+    "items": {
+      "revora": "Plataforma de operaciones de reservas para equipos de ventas de hoteles. Diseñamos y desarrollamos la interfaz del producto y su sitio de marketing.",
+      "takeover": "Nuestra propia aplicación de escritorio para llevar la contabilidad, la contratación, los contratos y el correo de una empresa en un solo lugar.",
+      "noir": "Sitio para un estudio privado de detallado de autos en San José, pensado para reservar una consulta.",
+      "emma": "Portafolio para una social media manager, con un panel privado donde agrega y reordena sus propias publicaciones.",
+      "knoz": "Sitio corporativo multilingüe para Knoz Al-Najah, una empresa de construcción.",
+      "simplicity": "Aplicación de presupuestos con sitio de marketing y panel web.",
+      "harsh": "Portafolio del diseñador de producto Harshdeep Nehra, con sus casos de estudio.",
+      "phantom": "Tienda en línea para un ensamblador de PC a medida, con catálogo de piezas y equipos armados.",
+      "reggaeeli": "Sitio de música para el proyecto de reggae Reggaeeli.",
+      "merged": "Sitio de captación de clientes para una empresa de construcción.",
+      "iraqi": "Sitio para una repostería casera de dulces de Medio Oriente.",
+      "mario": "Sitio de servicios para un negocio local de acarreo, hecho para generar llamadas."
+    },
+    "visit": "Visitar sitio",
+    "featured": "Trabajo reciente",
+    "more": "Más trabajo",
+    "templatesTitle": "Plantillas por industria",
+    "templatesDesc": "Ocho sitios de demostración para dentistas, restaurantes, bufetes de abogados y más. Recorre un flujo completo antes de que construyamos el tuyo.",
+    "templatesBtn": "Ver plantillas",
+    "ctaTitle": "¿Tienes un proyecto en mente?",
+    "ctaBtn": "Empieza tu proyecto",
+    "earlier": "Trabajo anterior"
   },
   "Merch": {
     "badge": {
@@ -1955,12 +1986,75 @@
       "legal": {
         "title": "Privacidad",
         "links": {
-          "1": "CodeWithAli. Todos los derechos reservados.",
+          "1": "Atlas Studio. Todos los derechos reservados.",
           "2": "Política de Privacidad",
           "3": "Términos de Servicio",
           "4": "Política de Cookies"
         }
       }
+    },
+    "formerly": "Antes CodeWithAli"
+  },
+  "Seo": {
+    "home": {
+      "title": "Atlas Studio | Estudio de diseño y desarrollo web en San José, CA",
+      "description": "Atlas Studio diseña, desarrolla y aloja sitios web, aplicaciones web y aplicaciones móviles para pequeñas empresas y startups. Con sede en San José, California, trabajamos con clientes de todo el mundo."
+    },
+    "about": {
+      "title": "Sobre el estudio",
+      "description": "Atlas Studio, antes CodeWithAli, es un pequeño estudio de ingeniería web en San José, California. Conoce al equipo, cómo trabajamos y qué valoramos."
+    },
+    "services": {
+      "title": "Servicios de diseño, desarrollo y alojamiento web",
+      "description": "Sitios web, aplicaciones web y móviles, diseño UI/UX, tiendas en línea, SEO y alojamiento con un solo equipo. Mira qué incluye cada servicio."
+    },
+    "webDevelopment": {
+      "title": "Desarrollo de sitios web a medida",
+      "description": "Sitios web rápidos y programados a medida con Next.js y React. Pensados para tu negocio, fáciles de actualizar y listos para los buscadores."
+    },
+    "mobile": {
+      "title": "Desarrollo de aplicaciones móviles para iOS y Android",
+      "description": "Diseñamos y desarrollamos aplicaciones móviles para iOS y Android, desde el primer prototipo hasta su publicación en App Store y Google Play."
+    },
+    "uiux": {
+      "title": "Diseño UI/UX",
+      "description": "Diseño de interfaz y experiencia para sitios web y aplicaciones: investigación, wireframes, prototipos y un sistema de diseño listo para desarrollar."
+    },
+    "ecommerce": {
+      "title": "Desarrollo de tiendas en línea",
+      "description": "Tiendas en línea con pago seguro, inventario y cobro con tarjeta. Hechas para cargar rápido y convertir visitas en pedidos."
+    },
+    "seo": {
+      "title": "Servicios de optimización SEO",
+      "description": "SEO técnico, velocidad de carga, datos estructurados y mejoras de contenido para que los clientes adecuados encuentren tu sitio en Google."
+    },
+    "hosting": {
+      "title": "Alojamiento web y mantenimiento",
+      "description": "Alojamiento gestionado con monitoreo, copias de seguridad, actualizaciones de seguridad y pequeños cambios de contenido, para que tu sitio siga rápido y en línea."
+    },
+    "portfolio": {
+      "title": "Portafolio: sitios web y aplicaciones que hemos creado",
+      "description": "Trabajo reciente de Atlas Studio: software para hoteles, un estudio de detallado de autos, portafolios de creadores, tiendas en línea y más. Visita los sitios en vivo."
+    },
+    "contact": {
+      "title": "Contáctanos para una consulta gratuita",
+      "description": "Cuéntanos tu proyecto y recibe respuesta en 24 horas. Consulta gratuita y un presupuesto claro."
+    },
+    "costSimulator": {
+      "title": "Calculadora de costo de sitio web",
+      "description": "Calcula cuánto costará tu sitio web o aplicación. Elige las funciones que necesitas y mira un rango de precio."
+    },
+    "merchandise": {
+      "title": "Productos",
+      "description": "Camisetas, sudaderas y accesorios de Atlas Studio."
+    },
+    "terms": {
+      "title": "Términos y condiciones",
+      "description": "Los términos que rigen los servicios digitales y de desarrollo web de Atlas Studio."
+    },
+    "contract": {
+      "title": "Contrato",
+      "description": "Contrato de proyecto para clientes de Atlas Studio."
     }
   }
 }

@@ -14,7 +14,7 @@ const issue: NewsletterIssue = {
     {
       type: "lead",
       children:
-        "Hello from the brand-new CodeWithAli studio newsletter. Here is what we shipped, read, and argued about in April 2026.",
+        "Hello from the brand-new Atlas Studio newsletter. Here is what we shipped, read, and argued about in April 2026.",
     },
     { type: "h2", id: "we-shipped", children: "We shipped" },
     {

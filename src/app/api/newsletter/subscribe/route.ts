@@ -131,9 +131,9 @@ export async function POST(req: NextRequest) {
       }
       // Send welcome email
       await resend.emails.send({
-        from: "CodeWithAli <hello@codewithali.com>",
+        from: "Atlas Studio <hello@codewithali.com>",
         to: email,
-        subject: "Welcome to the CodeWithAli Dispatch",
+        subject: "Welcome to the Atlas Studio Dispatch",
         html: welcomeEmailHtml(),
         text: welcomeEmailText(),
       });
@@ -159,7 +159,7 @@ function welcomeEmailHtml(): string {
           <table width="560" cellpadding="0" cellspacing="0" style="background:#0F0F10;border:1px solid rgba(255,255,255,0.08);border-radius:16px;overflow:hidden;">
             <tr>
               <td style="padding:32px 32px 24px;border-bottom:1px solid rgba(255,255,255,0.05);">
-                <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#D4AF37;">CodeWithAli</div>
+                <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#D4AF37;">Atlas Studio</div>
                 <div style="font-size:24px;font-weight:600;margin-top:6px;color:#FFFFFF;">Welcome to the Dispatch.</div>
               </td>
             </tr>
@@ -168,7 +168,7 @@ function welcomeEmailHtml(): string {
                 <p>You're on the list.</p>
                 <p>Once a month you'll get a short email — what we shipped, what we read, and what we argued about. Zero affiliates, zero tracking pixels, one-click unsubscribe.</p>
                 <p>If you've got a project, a question, or a piece of work you'd like us to look at — just reply. These replies land in a real human inbox.</p>
-                <p style="margin-top:24px;color:rgba(255,255,255,0.55);">— The CodeWithAli team</p>
+                <p style="margin-top:24px;color:rgba(255,255,255,0.55);">— The Atlas Studio team</p>
               </td>
             </tr>
             <tr>
@@ -186,7 +186,7 @@ function welcomeEmailHtml(): string {
 
 function welcomeEmailText(): string {
   return [
-    "Welcome to the CodeWithAli Dispatch.",
+    "Welcome to the Atlas Studio Dispatch.",
     "",
     "You're on the list.",
     "",
@@ -194,7 +194,7 @@ function welcomeEmailText(): string {
     "",
     "If you've got a project, a question, or a piece of work you'd like us to look at — just reply.",
     "",
-    "— The CodeWithAli team",
+    "— The Atlas Studio team",
     "codewithali.com",
   ].join("\n");
 }

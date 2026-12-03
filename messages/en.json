@@ -170,7 +170,7 @@
     "desc": " More than just developers, we're partners in your digital journey, committed to transforming your ideas into powerful digital experiences.",
     "mission": {
       "header": " Our Mission",
-      "desc": "At CodeWithAli, our mission is to empower businesses and individuals through thoughtfully crafted digital solutions. We believe technology should be both powerful and accessible, driving real results while providing exceptional user experiences.",
+      "desc": "At Atlas Studio, our mission is to empower businesses and individuals through thoughtfully crafted digital solutions. We believe technology should be both powerful and accessible, driving real results while providing exceptional user experiences.",
       "sub": "  Global Reach, Personal Touch",
       "subDesc": " We work with clients worldwide but maintain the personalized attention of a boutique agency. Every project receives our full dedication regardless of size.",
       "sub2": " Results-Driven Development",
@@ -277,7 +277,7 @@
       "badge": "OUR STORY",
       "title": "How We Started",
       "header": "From Passion to Purpose",
-      "sub": "CodeWithAli began in 2019 when our founder Ali identified a gap in the market: businesses needed technical excellence combined with strategic guidance. What started as freelance consulting quickly grew as clients recognized our unique approach.",
+      "sub": "Atlas Studio (formerly CodeWithAli) began in 2019 when our founder Ali identified a gap in the market: businesses needed technical excellence combined with strategic guidance. What started as freelance consulting quickly grew as clients recognized our unique approach.",
       "subDesc": "Today, we've evolved into a full-service digital agency, maintaining our core values while expanding our capabilities to serve a diverse range of clients.",
       "header2": "Our Growth Philosophy",
       "sub2": "We believe in sustainable growth—both for our clients and ourselves. Rather than scaling rapidly at the expense of quality, we've carefully built our team with specialized experts who share our dedication to excellence.",
@@ -1704,7 +1704,7 @@
   "Portfolio": {
     "title": "Our",
     "title2": "Portfolio",
-    "sub": "Presented here are websites we have designed and developed for our clients.",
+    "sub": "Sites and products we designed, built and launched for clients, plus products of our own.",
     "category": {
       "1": "Web Development",
       "2": "Desktop Development",
@@ -1714,7 +1714,38 @@
       "6": ""
     },
     "holder": "Project Image Placeholder",
-    "viewbtn": "View Project"
+    "viewbtn": "View Project",
+    "kinds": {
+      "web": "Website",
+      "saas": "SaaS product",
+      "product": "In-house product",
+      "app": "Web and desktop app",
+      "design": "Design",
+      "store": "Online store"
+    },
+    "items": {
+      "revora": "Booking operations platform for hotel sales teams. We designed and built the product interface and its marketing site.",
+      "takeover": "Our own desktop app for running a company’s books, hiring, contracts and inbox in one place.",
+      "noir": "Site for a private car detailing studio in San Jose, built around booking a consultation.",
+      "emma": "Portfolio for a social media manager, with a private dashboard where she adds and reorders her own posts.",
+      "knoz": "Multilingual company site for Knoz Al-Najah, a construction business.",
+      "simplicity": "Budgeting app with a marketing site and a web dashboard.",
+      "harsh": "Portfolio for product designer Harshdeep Nehra, showing his case studies.",
+      "phantom": "Online store for a custom PC builder, with parts listings and prebuilt systems.",
+      "reggaeeli": "Music site for the reggae project Reggaeeli.",
+      "merged": "Lead generation site for a construction company.",
+      "iraqi": "Site for a home bakery selling Middle Eastern sweets.",
+      "mario": "Service site for a local hauling business, built to bring in phone calls."
+    },
+    "visit": "Visit site",
+    "featured": "Latest work",
+    "more": "More work",
+    "templatesTitle": "Industry starter templates",
+    "templatesDesc": "Eight demo sites for dentists, restaurants, law firms and more. Click through a full flow before we build yours.",
+    "templatesBtn": "Browse templates",
+    "ctaTitle": "Have a project in mind?",
+    "ctaBtn": "Start your project",
+    "earlier": "Earlier work"
   },
   "Merch": {
     "badge": {
@@ -1954,12 +1985,75 @@
       "legal": {
         "title": "Privacy",
         "links": {
-          "1": "CodeWithAli. All rights reserved.",
+          "1": "Atlas Studio. All rights reserved.",
           "2": "Privacy Policy",
           "3": "Terms of Service",
           "4": "Cookie Policy"
         }
       }
+    },
+    "formerly": "Formerly CodeWithAli"
+  },
+  "Seo": {
+    "home": {
+      "title": "Atlas Studio | Web design and development studio in San Jose, CA",
+      "description": "Atlas Studio designs, builds and hosts websites, web apps and mobile apps for small businesses and startups. Based in San Jose, California, working with clients worldwide."
+    },
+    "about": {
+      "title": "About the studio",
+      "description": "Atlas Studio, formerly CodeWithAli, is a small web engineering studio in San Jose, California. Meet the team, how we work and what we value."
+    },
+    "services": {
+      "title": "Web design, development and hosting services",
+      "description": "Websites, web apps, mobile apps, UI/UX design, online stores, SEO and hosting from one small team. See what each service includes."
+    },
+    "webDevelopment": {
+      "title": "Custom website development",
+      "description": "Fast, custom-coded websites built with Next.js and React. Designed around your business, easy to update and ready for search engines."
+    },
+    "mobile": {
+      "title": "Mobile app development for iOS and Android",
+      "description": "We design and build mobile apps for iOS and Android, from the first prototype to the App Store and Google Play release."
+    },
+    "uiux": {
+      "title": "UI/UX design",
+      "description": "Interface and experience design for websites and apps: research, wireframes, prototypes and a design system your developers can build from."
+    },
+    "ecommerce": {
+      "title": "E-commerce website development",
+      "description": "Online stores with secure checkout, inventory and card payments. Built to load fast and turn visitors into orders."
+    },
+    "seo": {
+      "title": "SEO optimization services",
+      "description": "Technical SEO, page speed, structured data and content fixes that help the right customers find your site on Google."
+    },
+    "hosting": {
+      "title": "Web hosting and maintenance",
+      "description": "Managed hosting with monitoring, backups, security updates and small content edits, so your site stays fast and online."
+    },
+    "portfolio": {
+      "title": "Portfolio: websites and apps we built",
+      "description": "Recent work from Atlas Studio: hotel software, a car detailing studio, creator portfolios, online stores and more. See the live sites."
+    },
+    "contact": {
+      "title": "Contact us for a free consultation",
+      "description": "Tell us about your project and get a reply within 24 hours. Free consultation and a clear quote."
+    },
+    "costSimulator": {
+      "title": "Website cost calculator",
+      "description": "Estimate what your website or app will cost. Pick the features you need and see a price range."
+    },
+    "merchandise": {
+      "title": "Merchandise",
+      "description": "Atlas Studio shirts, hoodies and accessories."
+    },
+    "terms": {
+      "title": "Terms and conditions",
+      "description": "The terms that govern Atlas Studio website development and digital services."
+    },
+    "contract": {
+      "title": "Contract",
+      "description": "Project contract for Atlas Studio clients."
     }
   }
 }

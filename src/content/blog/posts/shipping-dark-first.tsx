@@ -13,7 +13,7 @@ const post: BlogPost = {
   tags: ["design-systems", "motion", "nextjs"],
   cover: {
     src: "/homepage/home.png",
-    alt: "CodeWithAli homepage shown in dark mode",
+    alt: "Atlas Studio homepage shown in dark mode",
     credit: "codewithali.com — homepage",
   },
   featured: true,

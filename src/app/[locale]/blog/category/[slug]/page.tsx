@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -23,7 +24,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const category = getCategory(slug);
   return {
-    title: `${category.name} — CodeWithAli Blog`,
+    title: `${category.name} — Atlas Studio Blog`,
     description: category.description,
   };
 }
@@ -33,7 +34,9 @@ export default async function BlogCategoryPage({
 }: {
   params: Promise<RouteParams>;
 }) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
+  // Lets next-intl render this page statically; without it the page returns a 500
+  setRequestLocale(locale);
   const category = CATEGORIES.find((c) => c.slug === slug);
   if (!category) notFound();
   const posts = getPostsByCategory(slug);
